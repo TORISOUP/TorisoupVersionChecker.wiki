@@ -14,3 +14,7 @@
 
 警告は出ていますがこのまま放置しても問題はありません。
 また「TORISOUP Version Checker」をインストールすれば正常に表示されるようになります。
+
+## 質問やバグ報告がしたい
+
+* https://twitter.com/toRisouP にリプライかDMを下さい
